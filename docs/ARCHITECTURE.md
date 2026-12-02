@@ -1,6 +1,6 @@
 # Project Portfolio index - Architecture and design rationale
 
-*Last updated: 2026-11-07 · commit 8a9bd36d4*
+*Last updated: 2026-12-02 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -17,13 +17,9 @@ formatting) does not record how each entry was drafted, so no claim is made abou
 
 ## 3. Architecture at a glance
 
-```mermaid
-graph LR
-    A["Author - Markdown editing"] -->|maintains| B["README.md - GitHub-flavoured Markdown"]
-    B -->|links to| C["Project repositories - GitHub"]
-    B -->|links to| D["Live demos - Streamlit Community Cloud"]
-    E["Reader or recruiter - Browser"] -->|reads| B
-```
+![Architecture at a glance diagram](diagrams/architecture-at-a-glance.png)
+
+Diagram source: [architecture-at-a-glance.drawio](diagrams/architecture-at-a-glance.drawio)
 
 - The author maintains one file; it links to project repositories and live demos; readers only read.
 

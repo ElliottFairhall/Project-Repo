@@ -18,7 +18,7 @@ A comprehensive financial platform combining real-time market data with AI-drive
 - **Key Features**: Multi-asset comparison, volatility risk engine, and VADER-based news sentiment scoring.
 - **Tech Stack**: Python, Streamlit, yfinance, Plotly, VaderSentiment.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://elliottfairhall-stock-analysis-tool-main-pgogm7.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://stock-analysis-tool-ncaioawfpnpuckmskgxicd.streamlit.app/)
 
 ______________________________________________________________________
 
@@ -32,7 +32,7 @@ A statistical modeling tool that visualizes historical ocean trends and projects
   filtering.
 - **Tech Stack**: Python, Streamlit, Pandas, SciPy, Plotly.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://elliottfairhall-sea-level-prediction-main-f0riix.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sealeveldataflakes.streamlit.app/)
 
 ______________________________________________________________________
 
@@ -59,7 +59,7 @@ A premium analytics dashboard for visualizing complex web traffic patterns and u
 - **Key Features**: Anomaly detection, geospatial user mapping, session retention metrics, and device breakdown.
 - **Tech Stack**: Python, Streamlit, Plotly, Pandas.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://elliottfairhall-forum-page-views-analysis-main-3fr0fy.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://forum-page-views-analysis-emvvecqlx4bugfulrp8rw5.streamlit.app/)
 
 ______________________________________________________________________
 
@@ -72,7 +72,7 @@ A machine learning application demonstrating real-time classification inference.
 - **Key Features**: Random Forest classification, real-time probability metrics, and interactive parameter workspace.
 - **Tech Stack**: Python, Streamlit, Scikit-learn, Pandas.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://elliottfairhall-iris-flower-prediction-main-e0ikd7.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://irisdataflakes.streamlit.app/)
 
 ______________________________________________________________________
 

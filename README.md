@@ -92,6 +92,26 @@ data governance framework.
 
 ______________________________________________________________________
 
+### [London Lions Analytics](https://github.com/ElliottFairhall/london-lions-analytics)
+
+**Learning project, fictional football club**
+
+A Snowflake design for a "Single Player View", using public Transfermarkt data.
+
+- **Tech Stack**: SQL (Snowflake dialect), Python, medallion architecture, Kimball dimensional modelling.
+
+______________________________________________________________________
+
+### [SecureLife Database](https://github.com/ElliottFairhall/securelife-database)
+
+**Learning project, fictional insurer**
+
+A Snowflake design for a Single Customer View across motor, home and life policies. Design and scripts only.
+
+- **Tech Stack**: SQL (Snowflake dialect), medallion architecture.
+
+______________________________________________________________________
+
 ## 🎓 Snowflake Tutorials
 
 A comprehensive collection of guides, demonstrations, and practical examples covering various Snowflake features and
@@ -143,5 +163,6 @@ ______________________________________________________________________
 **Elliott Fairhall**
 
 - **Website**: [data-flakes.dev](https://data-flakes.dev)
+- **Projects**: [data-flakes.dev/projects](https://www.data-flakes.dev/projects/)
 - **GitHub**: [@ElliottFairhall](https://github.com/ElliottFairhall)
-- **LinkedIn**: [Elliott Fairhall](https://uk.linkedin.com/in/elliott-fairhall-666945105)
+- **LinkedIn**: [Elliott Fairhall](https://www.linkedin.com/in/elliottfairhall/)

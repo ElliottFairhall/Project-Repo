@@ -80,13 +80,13 @@ ______________________________________________________________________
 
 ### [TechTrend Database](https://github.com/ElliottFairhall/techtrend-database)
 
-**Production-Grade Snowflake Cloud Data Platform**
+**Learning project: a Snowflake platform design for a fictional retailer**
 
-A full medallion architecture for TechTrend, a UK-based technology retail chain, built on Snowflake. Implements
+A full medallion architecture for TechTrend, a fictional UK technology retail chain, built on Snowflake. Implements
 dimensional modelling, SCD Type 2 history tracking, ETL orchestration, a business intelligence layer, and an automated
 data governance framework.
 
-- **Key Features**: 8-dimension star schema with SCD Type 2, 4-phase ETL pipeline, 5 analytical BI views, 25+ data
+- **Key Features**: 8-dimension star schema with SCD Type 2, 4-phase ETL pipeline, 5 analytical BI views, about 20 data
   quality rules, column and row-level security, UK fiscal year and GDPR compliance.
 - **Tech Stack**: SQL (Snowflake dialect), Kimball dimensional modelling, Snowflake Streams, Tasks, Dynamic Tables.
 
@@ -148,9 +148,9 @@ ______________________________________________________________________
 
 ### [Google Drive to Azure Sync](https://github.com/ElliottFairhall/Google-Drive-to-Azure-Blob-Storage)
 
-**Enterprise Data Migration Pipeline**
+**File sync and backup script**
 
-An automated, secure solution for synchronizing corporate data between cloud providers.
+Copies new and changed files from a Google Drive folder to Azure Blob Storage.
 
 - **Key Features**: Incremental sync, Azure Key Vault integration, detailed logging, and cost-effective Blob Storage
   archival.
